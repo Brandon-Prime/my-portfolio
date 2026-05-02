@@ -1,0 +1,163 @@
+%===========================================================
+%  Brandon Dsouza --- Curriculum Vitae
+%  Compiler : pdfLaTeX
+%  Platform : Overleaf  (overleaf.com)
+%  Note     : All contact links are clickable in the PDF
+%===========================================================
+\documentclass[10pt, a4paper]{article}
+
+% ── Packages ────────────────────────────────────────────
+\usepackage[a4paper, top=1.8cm, bottom=1.8cm,
+            left=1.8cm, right=1.8cm]{geometry}
+\usepackage{fontenc}
+\usepackage{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+
+% ── Colours ─────────────────────────────────────────────
+\definecolor{accent}{HTML}{1A5276}
+\definecolor{lightgrey}{HTML}{7F8C8D}
+\definecolor{linkblue}{HTML}{1A5276}
+
+% ── Clickable hyperlinks ─────────────────────────────────
+\hypersetup{
+  colorlinks = true,
+  urlcolor   = linkblue,
+  hidelinks
+}
+
+\pagestyle{empty}
+
+% ── Section headings ─────────────────────────────────────
+\titleformat{\section}
+  {\large\bfseries\color{accent}}{}{0em}{}
+  [\vspace{1pt}\color{accent}\titlerule\vspace{4pt}]
+\titlespacing{\section}{0pt}{10pt}{4pt}
+
+% ── Lists ────────────────────────────────────────────────
+\setlist[itemize]{
+  leftmargin=1.4em, topsep=2pt,
+  itemsep=1pt, parsep=0pt, label=\textbullet
+}
+
+% ── Custom commands ───────────────────────────────────────
+\newcommand{\cvrow}[2]{%
+  \noindent
+  \begin{tabularx}{\linewidth}{@{}X r@{}}
+    \textbf{#1} &
+    \small\textit{\textcolor{lightgrey}{#2}}
+  \end{tabularx}\vspace{1pt}}
+
+\newcommand{\skillrow}[2]{%
+  \noindent
+  \begin{tabularx}{\linewidth}
+    {@{}>{{\bfseries}}p{3.8cm} X@{}}
+    #1 & #2
+  \end{tabularx}\vspace{2pt}}
+
+%===========================================================
+\begin{document}
+%===========================================================
+
+% ── HEADER ───────────────────────────────────────────────
+\begin{center}
+  {\Huge\bfseries\color{accent} Brandon Dsouza}\\[6pt]
+  \small
+  \faPhone\ \href{tel:+919096806316}{+91 9096806316}
+  \quad\textcolor{lightgrey}{|}\quad
+  \faEnvelope\ \href{mailto:brandyndsouza@gmail.com}
+    {brandyndsouza@gmail.com}
+  \quad\textcolor{lightgrey}{|}\quad
+  \faMapMarker*\ Vasai, Maharashtra, India
+  \\[4pt]
+  \faLinkedin\ \href{https://linkedin.com/in/brandondsouza1303}
+    {linkedin.com/in/brandondsouza1303}
+\end{center}
+
+\vspace{-4pt}
+{\color{accent}\rule{\linewidth}{1.2pt}}
+\vspace{4pt}
+
+% ── EDUCATION ────────────────────────────────────────────
+\section{Education}
+
+% B.Tech ─────────────────────────────────────────────────
+\cvrow{FR. Conceicao Rodrigues College of Engineering
+  (FR.~CRCE), Bandra, Mumbai}{2024 -- 2028}
+\textit{Bachelor of Technology ---
+  Electronics and Computer Science}
+\\[8pt]
+
+% HSC ─────────────────────────────────────────────────────
+\cvrow{St. Peter Junior College of Science, Commerce
+  and Arts, Vasai}{2022 -- 2024}
+\textit{Higher Secondary Certificate (HSC) ---
+  Science Stream}
+\\[8pt]
+
+% SSC ─────────────────────────────────────────────────────
+\cvrow{Holy Family Convent High School,
+  Vasai}{Until 2022}
+\textit{Secondary School Certificate (SSC)}
+
+% ── TECHNICAL SKILLS ─────────────────────────────────────
+\section{Technical Skills}
+\skillrow{Frontend:}{HTML, CSS, JavaScript}
+\skillrow{Backend \& Core:}{Java, Python, C, C++}
+\skillrow{Hardware \& Tools:}{Microcontrollers, Sensors,
+  IoT, Git, GitHub}
+
+% ── PROJECTS ─────────────────────────────────────────────
+\section{Projects}
+
+% Project A ───────────────────────────────────────────────
+\cvrow{AI-Powered Financial Life Management System}{}
+\textit{\small\textcolor{lightgrey}{Tech Stack: HTML,
+  CSS, JavaScript --- Full-Stack Web Application}}
+\begin{itemize}
+  \item Built a full-stack web application from scratch,
+    unifying expenses, budgeting, investments and taxation
+    into a single intelligent platform.
+  \item Unified real-time dashboard of complete financial
+    health, replacing multiple disconnected apps.
+  \item AI-driven insights for better decision-making,
+    efficient budgeting and savings optimisation.
+  \item Eliminates fragmented personal finance tooling
+    with one integrated, intelligent system.
+\end{itemize}
+
+\vspace{4pt}
+
+% Project B ───────────────────────────────────────────────
+\cvrow{Disaster Response Management System}{}
+\textit{\small\textcolor{lightgrey}{Tech Stack:
+  Data Structures \& Algorithms (C / Java)}}
+\begin{itemize}
+  \item Structured emergency dispatch using core data
+    structures to organise and prioritise requests.
+  \item Area-based incident tracking for geographic
+    visibility of active emergencies.
+  \item Queue-based dispatch for fair, consistent and
+    timely response handling.
+  \item Rollback mechanism to correct errors and maintain
+    accurate, reliable incident records.
+\end{itemize}
+
+% ── ACHIEVEMENTS & EXTRA-CURRICULARS ─────────────────────
+\section{Achievements \& Extra-Curriculars}
+\begin{itemize}
+  \item \textbf{Football --- DSO Phalghar District:}
+    Winner
+  \item \textbf{Football --- Vasai Virar United
+    U-17 PDFA:} Winner
+\end{itemize}
+
+\end{document}
